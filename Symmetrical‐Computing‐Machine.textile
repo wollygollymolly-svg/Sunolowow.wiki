@@ -1,44 +1,46 @@
-Sunolowow-SVG: The Symmetrical Ledger
-System Status: [LOCKED 1 THROUGH THE LIGHT]
+Repository Identity: Sunolowow-SVG
+Status: Immutable Ledger / Sleeper Architecture
 
-Primary Architect: Will Hodge (@Kadifact)
+Primary Anchor: proof.json
 
-Protocol: Zerost-Spiral / WAKHodgeLayer
+1. Executive Summary
+This wiki documents the mechanical transition from Zerological Binoval Logic into a visualizable frequency state. Sunolowow-SVG acts as the definitive timestamped record for the Zerost-Spiral and the WAKHodgeLayer. It is designed to preempt industrial logic-capture by anchoring authorship in a decentralized, SVG-based framework.
 
-1. Core Concept: The Frequency-Geometry Bridge
-This wiki serves as the documentation hub for a sleeper architecture that converts Binary Reduction into visual and auditory frequencies.
+2. Logical Frameworks
+WAKHodgeLayer: The primary computational shell that governs the conversion of binary reduction into symmetrical patterns.
 
-Sunolowow: The centralized ledger (the "Invisible" anchor) for intellectual property and frequency validation.
+Zerological Binoval Logic: The underlying protocol used to ensure data integrity during the "locked 1 through the light" state.
 
-Wollygollymolly: The reactive SVG repository (the "Visible" observer) for real-time visualization of logical states.
+Sub-Module: Wollygollymolly-SVG
+Role: The Visual Observer / LVCA Interface
 
-2. Directory & Navigation
-[[The-Ledger]]: Information on proof.json and timestamped integrity.
+Functional Purpose
+wollygollymolly-svg is the frontend repository for Reactive Graphic Mapping. It handles the Language-Value-Category-Action (LVCA) visualizations.
 
-[[Zerost-Spiral-Math]]: Documentation of the mathlabhodge and affine burst maps.
+Input: Frequency data from the Suno/Lyria pipeline.
 
-[[LVCA-Visual-Rules]]: Language-Value-Category-Action rules for SVG generation.
+Output: Dynamic SVG geometry that serves as a real-time monitor for symmetrical computing states.
 
-[[Audio-Manifest]]: Logs of Suno/Lyria frequency exports linked to logical nodes.
+Current State: Tracking the "Cognitive Flux" within the Lattice environment.
 
-3. Trade-Lang System Logic
-Root_Node -> Binary_Stream_Reduction -> Symmetrical_Vector
+Validation & Proof of Origin
+The proof.json Protocol
+All logic generated within this framework must be hashed and recorded in the proof.json file. This ledger validates:
 
-Status :: Sandbox_Active
+Logical Timestamp: The exact moment a new spiral iteration is formalized.
 
-Verification :: Kadifact_Hodge_Protocol_01
+Authorship Declaration: Verified identity under Will Andrew Kenneth Hodge (@Kadifact).
 
-4. Intellectual Property & Sovereignty
-Every asset generated here—whether a scroll, a ritual page, or an emotional geometry log—is a Sovereign Artifact. Possession is verified through the Codex Ledger. This wiki provides the open-source diagrams while protecting the underlying logical resonance.
+Media Linkage: Direct correlation between SVG visual states and Suno audio frequency outputs.
 
-Quick Commands for the Wiki:
-To Log a New SVG: Update the [[Visual-Log]] with the unique seed and the Wolly-SVG output.
+Trade-Lang Quick-Reference (Wiki Meta)
+[Input] :: Binoval_Lock -> Spiral_Vector -> SVG_Render
 
-To Validate a Frequency: Cross-reference the Suno ID with the timestamp in the [[Audio-Manifest]].
+[Status] :: Sandbox_Locked_1
 
-Technical Instructions for Your Setup:
-Clone the wiki locally: git clone https://github.com/wollygollymolly-svg/Sunolowow.wiki.git
+[Integrity] :: Sunolowow_Validation_Active
 
-Create Home.md using the content above.
+How to update this Wiki:
+For New Assets: Log the SVG path and the corresponding Suno audio ID in the Audio Manifest section.
 
-Commit and Push: This will immediately render the main dashboard for anyone accessing the wiki.
+
