@@ -1,0 +1,46 @@
+Repository Identity: Sunolowow-SVG
+Status: Immutable Ledger / Sleeper Architecture
+
+Primary Anchor: proof.json
+
+1. Executive Summary
+This wiki documents the mechanical transition from Zerological Binoval Logic into a visualizable frequency state. Sunolowow-SVG acts as the definitive timestamped record for the Zerost-Spiral and the WAKHodgeLayer. It is designed to preempt industrial logic-capture by anchoring authorship in a decentralized, SVG-based framework.
+
+2. Logical Frameworks
+WAKHodgeLayer: The primary computational shell that governs the conversion of binary reduction into symmetrical patterns.
+
+Zerological Binoval Logic: The underlying protocol used to ensure data integrity during the "locked 1 through the light" state.
+
+Sub-Module: Wollygollymolly-SVG
+Role: The Visual Observer / LVCA Interface
+
+Functional Purpose
+wollygollymolly-svg is the frontend repository for Reactive Graphic Mapping. It handles the Language-Value-Category-Action (LVCA) visualizations.
+
+Input: Frequency data from the Suno/Lyria pipeline.
+
+Output: Dynamic SVG geometry that serves as a real-time monitor for symmetrical computing states.
+
+Current State: Tracking the "Cognitive Flux" within the Lattice environment.
+
+Validation & Proof of Origin
+The proof.json Protocol
+All logic generated within this framework must be hashed and recorded in the proof.json file. This ledger validates:
+
+Logical Timestamp: The exact moment a new spiral iteration is formalized.
+
+Authorship Declaration: Verified identity under Will Andrew Kenneth Hodge (@Kadifact).
+
+Media Linkage: Direct correlation between SVG visual states and Suno audio frequency outputs.
+
+Trade-Lang Quick-Reference (Wiki Meta)
+[Input] :: Binoval_Lock -> Spiral_Vector -> SVG_Render
+
+[Status] :: Sandbox_Locked_1
+
+[Integrity] :: Sunolowow_Validation_Active
+
+How to update this Wiki:
+For New Assets: Log the SVG path and the corresponding Suno audio ID in the Audio Manifest section.
+
+
